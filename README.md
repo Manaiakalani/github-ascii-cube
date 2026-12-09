@@ -1,10 +1,11 @@
-# GitHub ASCII Cube
+<div align="center">
+  <h1>GitHub ASCII Cube</h1>
+  <img src="docs/screenshot.png" alt="ASCII cube textured with the GitHub Mona logo, with Pause and Color controls" width="800" />
+</div>
 
 [Live demo](https://manaiakalani.github.io/github-ascii-cube/)
 
 A rotating cube textured with the GitHub Mona logo, drawn as ASCII by a GLSL post-process shader. It recreates the cube in the [GitHub Shop](https://thegithubshop.com) footer: Mona on a box, rendered with the character ramp of two spaces, `.`, `<`, `>`, `#`.
-
-![ASCII cube textured with the GitHub Mona logo, with Pause and Color controls](docs/screenshot.png)
 
 Three.js r170 loads from jsDelivr. The page is `index.html`. [`about.html`](https://manaiakalani.github.io/github-ascii-cube/about.html) is a short write-up of the same pipeline.
 

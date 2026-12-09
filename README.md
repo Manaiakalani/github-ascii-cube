@@ -1,5 +1,8 @@
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.svg">
   <img src="docs/assets/logo.svg" alt="GitHub ASCII Cube logo" width="96" />
+  </picture>
   <h1>GitHub ASCII Cube</h1>
   <img src="docs/screenshot.png" alt="ASCII cube textured with the GitHub Mona logo, with Pause and Color controls" width="800" />
 </div>

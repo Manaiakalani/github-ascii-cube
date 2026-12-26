@@ -89,7 +89,9 @@ Rotation is a quaternion slerp toward a target, with damping `0.25`. An auto-spi
 .
 ├── index.html            # Scene, GLSL shaders, glyph atlas, controls, render loop
 ├── about.html            # Short write-up of the pipeline
-├── Dockerfile            # nginx:alpine image serving both HTML files
+├── robots.txt            # Points crawlers at the sitemap
+├── sitemap.xml           # Lists the two pages on GitHub Pages
+├── Dockerfile            # nginx:alpine image serving the site
 ├── docker-compose.yml    # Maps host port 8080 to container port 80
 ├── docs/assets/          # README logos and screenshot
 ├── .github/workflows/
@@ -119,6 +121,10 @@ To verify changes locally, serve the folder and check: arrow keys rotate and cha
 - **Docker port**: nginx listens on 80 inside the container; Compose maps it to 8080 on the host.
 - **No reduced-motion branch**: the page animates continuously (auto-spin and entrance) until paused; use the Pause button to stop it.
 - **GitHub Pages branch**: the workflow triggers on `master`, not `main`.
+
+## Contributing
+
+Issues and pull requests are welcome. The site has no build step, so most fixes are one-file changes — see "Testing and deployment" for local verification.
 
 ## License
 

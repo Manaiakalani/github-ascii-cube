@@ -9,6 +9,8 @@ RUN rm -rf /usr/share/nginx/html/*
 # Copy static files
 COPY index.html /usr/share/nginx/html/
 COPY about.html /usr/share/nginx/html/
+COPY robots.txt /usr/share/nginx/html/
+COPY sitemap.xml /usr/share/nginx/html/
 
 # Custom nginx config for SPA-friendly serving + caching
 RUN echo 'server { \
